@@ -126,7 +126,7 @@ public class ArenaFeature extends Feature<NoneFeatureConfiguration> {
         }
         // Dais in the middle
         forDisc(3, (dx, dz, d) -> {
-            set(level, c.offset(dx, 0, dz), d < 1.5 ? Blocks.REINFORCED_DEEPSLATE : Blocks.POLISHED_DEEPSLATE_SLAB.defaultBlockState().setValue(net.minecraft.world.level.block.SlabBlock.TYPE, net.minecraft.world.level.block.state.properties.SlabType.DOUBLE));
+            set(level, c.offset(dx, 0, dz), d < 1.5 ? Blocks.REINFORCED_DEEPSLATE.defaultBlockState() : Blocks.POLISHED_DEEPSLATE_SLAB.defaultBlockState().setValue(net.minecraft.world.level.block.SlabBlock.TYPE, net.minecraft.world.level.block.state.properties.SlabType.DOUBLE));
         });
         // Soul fire braziers
         for (int sx : new int[]{-1, 1}) {
@@ -160,7 +160,7 @@ public class ArenaFeature extends Feature<NoneFeatureConfiguration> {
                     for (int y = 1; y <= 6; y++) {
                         if (gate && y <= 4) continue;
                         boolean window = y >= 3 && y <= 4 && (Math.abs(dx) + Math.abs(dz)) % 4 == 0;
-                        set(level, base.above(y), window ? Blocks.IRON_BARS : y == 6 ? Blocks.WAXED_CHISELED_COPPER : Blocks.WAXED_CUT_COPPER);
+                        set(level, base.above(y), window ? Blocks.IRON_BARS : y == 6 ? Blocks.WAXED_OXIDIZED_CUT_COPPER : Blocks.WAXED_CUT_COPPER);
                     }
                 }
             }
@@ -173,7 +173,7 @@ public class ArenaFeature extends Feature<NoneFeatureConfiguration> {
                     for (int dz = -1; dz <= 1; dz++) {
                         for (int y = 1; y <= 12; y++) {
                             boolean core = dx == 0 && dz == 0;
-                            set(level, t.offset(dx, y, dz), core && y > 2 ? Blocks.WAXED_OXIDIZED_COPPER : y % 4 == 0 ? Blocks.WAXED_CHISELED_COPPER : Blocks.WAXED_COPPER_BLOCK);
+                            set(level, t.offset(dx, y, dz), core && y > 2 ? Blocks.WAXED_OXIDIZED_COPPER : y % 4 == 0 ? Blocks.WAXED_OXIDIZED_CUT_COPPER : Blocks.WAXED_COPPER_BLOCK);
                         }
                         set(level, t.offset(dx, 13, dz), Blocks.WAXED_OXIDIZED_CUT_COPPER);
                     }
@@ -186,12 +186,12 @@ public class ArenaFeature extends Feature<NoneFeatureConfiguration> {
         for (int i = 0; i < 8; i++) {
             double a = i * Math.PI / 4 + Math.PI / 8;
             BlockPos p = c.offset((int) Math.round(Math.cos(a) * 8), 0, (int) Math.round(Math.sin(a) * 8));
-            for (int y = 1; y <= 7; y++) set(level, p.above(y), y == 1 || y == 7 ? Blocks.WAXED_CHISELED_COPPER : Blocks.WAXED_COPPER_BLOCK);
+            for (int y = 1; y <= 7; y++) set(level, p.above(y), y == 1 || y == 7 ? Blocks.WAXED_OXIDIZED_CUT_COPPER : Blocks.WAXED_COPPER_BLOCK);
             set(level, p.above(8), Blocks.COPPER_BLOCK);
             set(level, p.above(4).relative(Direction.NORTH), Blocks.LANTERN.defaultBlockState().setValue(net.minecraft.world.level.block.LanternBlock.HANGING, false));
         }
         // Central dais
-        forDisc(4, (dx, dz, d) -> set(level, c.offset(dx, 1, dz), d < 2 ? Blocks.WAXED_CHISELED_COPPER : Blocks.WAXED_CUT_COPPER_SLAB));
+        forDisc(4, (dx, dz, d) -> set(level, c.offset(dx, 1, dz), d < 2 ? Blocks.WAXED_OXIDIZED_CUT_COPPER.defaultBlockState() : Blocks.WAXED_CUT_COPPER_SLAB.defaultBlockState()));
         BlockPos fire = c.offset(0, 1, 6);
         set(level, fire.relative(Direction.EAST, 8).above(0), Blocks.AIR);
         for (int sx : new int[]{-5, 5}) {
