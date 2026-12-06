@@ -1,0 +1,6 @@
+{
+ "type": "forge:add_features",
+ "biomes": "#minecraft:is_overworld",
+ "features": "mythicarms:copper_arena",
+ "step": "surface_structures"
+}

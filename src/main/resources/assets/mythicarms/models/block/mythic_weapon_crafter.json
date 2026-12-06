@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/cube_all",
+ "textures": {
+  "all": "mythicarms:block/mythic_weapon_crafter"
+ }
+}

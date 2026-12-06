@@ -1,0 +1,6 @@
+{
+ "type": "forge:add_features",
+ "biomes": "#minecraft:is_overworld",
+ "features": "mythicarms:ancient_arena",
+ "step": "underground_structures"
+}

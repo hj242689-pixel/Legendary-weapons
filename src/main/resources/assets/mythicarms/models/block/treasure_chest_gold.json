@@ -1,0 +1,82 @@
+{
+ "parent": "minecraft:block/cube",
+ "textures": {
+  "particle": "mythicarms:block/treasure_chest_gold",
+  "down": "mythicarms:block/treasure_chest_gold",
+  "up": "mythicarms:block/treasure_chest_gold",
+  "north": "mythicarms:block/treasure_chest_gold",
+  "south": "mythicarms:block/treasure_chest_gold",
+  "west": "mythicarms:block/treasure_chest_gold",
+  "east": "mythicarms:block/treasure_chest_gold"
+ },
+ "elements": [
+  {
+   "from": [
+    1,
+    0,
+    1
+   ],
+   "to": [
+    15,
+    14,
+    15
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#down"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#up"
+    },
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#north"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#south"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#west"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#east"
+    }
+   }
+  }
+ ]
+}

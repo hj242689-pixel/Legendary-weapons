@@ -1,0 +1,20 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "mythicarms:block/treasure_chest_iron",
+   "y": 0
+  },
+  "facing=east": {
+   "model": "mythicarms:block/treasure_chest_iron",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "mythicarms:block/treasure_chest_iron",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "mythicarms:block/treasure_chest_iron",
+   "y": 270
+  }
+ }
+}
